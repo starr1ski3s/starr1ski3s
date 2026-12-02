@@ -6,7 +6,7 @@
 
 <div align="center">
   
-  [straw](https://starr1ski3s.straw.page) . [color my tree](https://colormytree.me/2026/01M8VMAZSTC0PCJCV3TXXMRB19) . [prnspage](https://en.pronouns.page/@starr1ski3s)
+  [straw](https://starr1ski3s.straw.page) . [color my tree](https://colormytree.me/2026/01M8VMAZSTC0PCJCV3TXXMRB19) . [ata](https://starr1ski3s.atabook.org/)
 
 </div>
 
