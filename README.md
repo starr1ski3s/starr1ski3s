@@ -1,6 +1,6 @@
 <div align="center">
   
-  <img width="" height="" src="https://i.postimg.cc/4dLNQZF3/Untitled26-20260602201638.png" alt="top-divider">
+  <img width="" height="" src="https://i.postimg.cc/LXwF154F/Untitled26-20261202094133.png" alt="top-divider">
 
 </div>
 
@@ -25,13 +25,13 @@
 
 <div align="center">
   
-  ![](https://komarev.com/ghpvc/?username=starr1ski3s&color=c46c31&label=stars+★+&style=plastic)
+  ![](https://komarev.com/ghpvc/?username=starr1ski3s&color=229c5d&label=stars+★+&style=plastic)
   
 </div>
 
 <div align="center">
   
-  <img width="" height="" src="https://i.postimg.cc/FH3z5M7m/Untitled27-20260602201824.png" alt="bottom-divider">
+  <img width="" height="" src="https://i.postimg.cc/rmpPgkZD/Untitled27-20261202093946.png" alt="bottom-divider">
 
 </div>
 
