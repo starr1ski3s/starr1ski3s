@@ -18,16 +18,22 @@
 
 <div align="center">
   
-
-
+  ![](https://komarev.com/ghpvc/?username=starr1ski3s&color=229c5d&label=stars+★+&style=plastic)
   
 </div>
 
 <div align="center">
   
-  ![](https://komarev.com/ghpvc/?username=starr1ski3s&color=229c5d&label=stars+★+&style=plastic)
+  <img width="" height="" src="https://i.postimg.cc/JhzKZWhR/tumblr-33b4625a56a9ffa6dda6a1e038985797-20261202125545.png" alt="graphic">
   
 </div>
+
+<div align="center">
+
+  
+  
+</div>
+
 
 <div align="center">
   
