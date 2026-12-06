@@ -12,12 +12,6 @@
 
 <div align="center">
   
-  wip
-  
-</div>
-
-<div align="center">
-  
   ![](https://komarev.com/ghpvc/?username=starr1ski3s&color=229c5d&label=stars+★+&style=plastic)
   
 </div>
@@ -30,8 +24,13 @@
 
 <div align="center">
 
-  
-  
+  <details>
+      <summary> more about me !!! </summary>
+
+wiipp
+
+</details>
+
 </div>
 
 
